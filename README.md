@@ -1,7 +1,7 @@
 <div align="center">
 
 🎓 **Bachelor** in **Software Engineering** at **ÉTS**  
-💻 I work with **C#** and **JavaScript**  
+💻 I work with **C#**, **JavaScript**, **Python** and **React**
 🛠️ Personal projects: automation, web scraping in **Python**, **Raspberry Pi** tinkering, and **home server (homelab)** setups  
 
 🌲 Outdoors enthusiast: camping, hiking/trekking, kayaking 🛶  
